@@ -15,6 +15,9 @@ split into `.7z` volumes — join them with 7-Zip.
 All files live in the **[Releases](../../releases)** tab.
 Each release is one archive "folder".
 
+For a browsable list, open the website:
+https://kidd0ias.github.io/kidd0ias-s-public-stuffs/
+
 ---
 
 ## How to download
@@ -46,10 +49,3 @@ Each release may include a `SHA256SUMS.txt`. Check it with:
 - Only content I have the right to share is uploaded here.
 - No NSFW, gore, or copyrighted material.
 - This repo is a **mirror**, not a backup. Don't rely on it as your only copy.
-
----
-
-## Website
-
-A small static site lives in [`site/`](site/) and lists available releases
-automatically from the GitHub API.
