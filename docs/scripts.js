@@ -3,7 +3,7 @@
  */
 
 const OWNER = "kidd0ias";
-const REPO  = "kidd0ias-public-stuffs";
+const REPO  = "kidd0ias-s-public-stuffs";
 
 const API_URL = `https://api.github.com/repos/${OWNER}/${REPO}/releases?per_page=100`;
 
