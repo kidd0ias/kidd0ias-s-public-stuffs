@@ -126,6 +126,14 @@ async function loadReleases() {
       headers: { Accept: "application/vnd.github+json" },
     });
 
+    if (res.status === 404) {
+      // Repo exists but has no releases yet, or it's private/wrong name.
+      // Treat "no releases" as the normal empty state.
+      allReleases = [];
+      renderEmpty();
+      return;
+    }
+
     if (!res.ok) throw new Error(`GitHub API ${res.status}`);
 
     const data = await res.json();
